@@ -1,6 +1,6 @@
 {
   "name": "esday-demo-node",
-  "version": "0.6.3",
+  "version": "1.0.0",
   "description": "Minimal demo for using the esday library in a simple node script",
   "type": "module",
   "main": "index.js",
