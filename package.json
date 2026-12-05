@@ -29,6 +29,6 @@
   },
   "homepage": "https://github.com/BePo65/esday-demo-node#readme",
   "dependencies": {
-    "esday": "^1.1.0"
+    "esday": "^1.1.1"
   }
 }
